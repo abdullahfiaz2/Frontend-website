@@ -1,0 +1,1113 @@
+@media(min-width: 768px) and (max-width: 1024px) {
+    .home-image {
+                height: 100%;
+        width: 105%;
+    }
+
+    .card-experience {
+        width: 140px;
+    }
+
+    .EXPERIENCE {
+        position: relative;
+        left: -18px;
+    }
+
+    .card-projects {
+        width: 145px;
+    }
+
+    .PROJECT {
+        position: relative;
+        left: -16px;
+    }
+
+    .card-client {
+        width: 140px;
+    }
+
+    .CLIENT {
+        position: relative;
+        left: -20px;
+    }
+
+    .social-icons {
+        width: 235px;
+        left: -30px;
+    }
+
+    .process-sect {
+        width: 220px !important;
+    }
+
+    .process-sect2 {
+        width: 220px !important;
+    }
+
+    .process-sect3 {
+        width: 220px !important;
+    }
+
+    .process-sect4 {
+        width: 220px !important;
+    }
+
+    .adress-text {
+        width: 138px;
+    }
+
+    .location-text {
+        position: relative;
+        left: -15px;
+    }
+
+    .budget {
+        width: 205px;
+        position: relative;
+        left: -2px;
+        height: 35px;
+    }
+
+    .subject {
+        width: 200px;
+        height: 35px;
+        position: relative;
+        left: 1px;
+    }
+
+    .form-button {
+        position: relative;
+        left: -140px;
+    }
+
+    .discuss-section {
+        top: -15px;
+    }
+
+    .bottom-section {
+        position: relative;
+        top: 48px;
+    }
+
+    .bottom-nav a {
+        margin: 0px 3px;
+    }
+
+    .bottom-copy {
+        margin: 0px -9px;
+    }
+}
+
+@media(min-width: 426px) and (max-width: 768px) {
+    .home-image {
+                width: 110%;
+        left: -14px;
+        object-fit: cover;
+    }
+
+    .cards-row{
+                position: relative;
+        top: -90px;
+    }
+
+    .card-experience {
+        width: 100px;
+    }
+
+    .EXPERIENCE {
+        left: -38px;
+    }
+
+    .card-projects {
+        width: 135px;
+    }
+
+    .PROJECT {
+        left: -21px;
+    }
+
+    .card-client {
+        width: 100px;
+    }
+
+    .CLIENT {
+        left: -38px;
+    }
+
+    .About-image{
+                width: 100%;
+        position: relative;
+        top: -20px;
+    }
+
+    .About-section {
+        top: -120px;
+    }
+
+    .social-icons {
+        left: 70px;
+        top: -55px;
+    }
+
+    .p-contain{
+                height: 1365px;
+    }
+    .process-row{
+                position: relative;
+        top: 265px;
+    }
+
+    .About-professional {
+        top: -30px;
+    }
+
+    .professional-heading{
+        
+    }
+
+    .processcard-section {
+        top: 80px;
+    }
+
+    .process-sect {
+        width: 275px !important;
+    }
+
+    .process-sect2 {
+        width: 275px !important;
+        left: 160px;
+
+    }
+
+    .process-sect3 {
+        width: 275px !important;
+    }
+
+    .process-sect4 {
+        width: 275px !important;
+        left: 160px;
+    }
+
+    .SKILL {
+        top: -135px;
+    }
+
+    .SKILL-card {
+        top: -40px;
+    }
+
+    .happyclient-section {
+        position: relative;
+        top: 30px;
+    }
+
+    .clients-image {
+        height: 72px;
+        width: 133px;
+    }
+
+    .clients-image2 {
+        height: 72px;
+        width: 133px;
+    }
+
+    .clients-image3 {
+        height: 72px;
+        width: 133px;
+    }
+
+    .clients-image4 {
+                height: 56px;
+        width: 133px;
+    }
+
+    .Testimonial-section {
+        position: relative;
+        top: 50px;
+    }
+
+    .discuss-container {
+        height: 595px;
+        position: relative;
+        top: 95px;
+    }
+
+    .discuss-heading {
+        font-size: 25px;
+    }
+
+    .discuss-para {
+        font-size: 13px;
+    }
+
+    .address-image {
+        height: 35px;
+        width: 33px;
+    }
+
+    .address-main {
+        left: 14px;
+    }
+
+    .address-para {
+        width: 73px;
+    }
+
+    .adress-text {
+        width: 138px;
+    }
+
+    .location-image {
+        height: 40px;
+        width: 34px;
+    }
+
+    .location-text {
+        left: 2px;
+    }
+
+    .location-para {
+        width: 117px;
+    }
+
+    .call-image {
+        height: 25px;
+        width: 20px;
+    }
+
+    .call-main {
+        left: 20px;
+    }
+
+    .call-para {
+        width: 102px;
+    }
+
+    .call-text {
+        width: 106px;
+    }
+
+    .form-text {
+        font-size: 16px;
+    }
+
+    .budget {
+        position: relative;
+        left: -5px;
+        width: 140px;
+    }
+
+    .subject {
+        width: 135px;
+        position: relative;
+        left: 8px;
+    }
+
+    .form-button {
+        position: relative;
+        left: -80px;
+        top: -20px;
+    }
+
+    .bottom-section {
+        position: relative;
+        top: 52px;
+        height: 330px;
+    }
+
+    .bottom-nav a {
+        margin: 0px -1px;
+        font-size: 12px;
+    }
+
+    .bottom-copy {
+        margin: 0px -69px;
+        position: relative;
+        left: -40px;
+        font-size: 13px;
+    }
+}
+
+@media(min-width: 424px) and (max-width: 767px) {
+
+    html,
+    body {
+        height: 100%;
+        margin: 0;
+    }
+
+    .home-column {
+        top: -30px;
+    }
+
+    .cards-row {
+        position: relative;
+        top: -110px;
+    }
+
+    .card-experience {
+        width: 125px;
+    }
+
+    .EXPERIENCE {
+        position: relative;
+        left: -27px;
+    }
+
+    .card-projects {
+        width: 146px;
+    }
+
+    .home-image{
+                height: 100%;
+        width: 100%;
+        object-fit: cover;
+        position: relative;
+        top: -300px;
+    }
+
+    .PROJECT {
+        position: relative;
+        left: -16px;
+    }
+
+    .card-client {
+        width: 125px;
+    }
+
+    .CLIENT {
+        position: relative;
+        left: -15px;
+        padding: 0px 0px !important;
+        width: 153px !important;
+        top: 20px;
+    }
+
+    .About-image{
+                height: 100%;
+        width: 100%;
+        object-fit: cover;
+        position: relative;
+        top: -25px;
+    }
+
+    .About-section {
+        top: -280px;
+    }
+
+    .social-icons {
+        width: 228px;
+        left: 78px;
+        margin: 0px 0px;
+        top: -62px;
+        height: 54px;
+    }
+
+    .social-icons a {
+        top: 10px;
+    }
+
+    .About-professional {
+        position: relative;
+        top: -45px;
+    }
+
+    .process-section {
+        position: relative;
+        top: 315px;
+    }
+
+    .process-sect {
+        top: 75px;
+    }
+
+    .process-sect2 {
+        top: 40px;
+    }
+
+    .process-sect3 {
+        top: 30px;
+    }
+
+    .process-sect4 {
+        top: 30px;
+    }
+
+    .portfolio-section{
+                position: relative;
+        top: 335px;
+    }
+    .projectidea-section{
+                position: relative;
+        top: 340px;
+    }
+    .blog-section{
+        position: relative;
+        top: 340px;
+    }
+
+    .SKILL {
+        top: -150px;
+    }
+
+    .SKILL-contain{
+        height: 860px;
+    }
+
+    .Skill-sect {
+        top: -90px;
+    }
+
+    .clients-image3 {
+        position: relative;
+        left: -128px;
+    }
+
+    .clients-image4 {
+        position: relative;
+        left: 75px;
+        top: -95px;
+    }
+
+    .Testimonial-section {
+        position: relative;
+        top: -125px;
+    }
+
+    .discuss-section {
+        top: -190px;
+    }
+
+    .discuss-container {
+        height: 1230px;
+    }
+
+    .discuss-para {
+        font-size: 15px;
+    }
+
+    .address-main {
+        top: -65px;
+        left: -15px;
+    }
+    .adress-text{
+                position: relative;
+        left: 62px;
+    }
+
+    .address-para {
+        position: relative;
+        left: -20px;
+    }
+
+    .location-image {
+        position: relative;
+        top: -35px;
+    }
+
+    .location-main {
+        top: -95px;
+        left: -30px;
+    }
+
+    .call-image {
+        position: relative;
+        top: -45px;
+    }
+
+    .call-main {
+        top: -103px;
+        left: -37px;
+    }
+
+    .social-icon {
+        position: relative;
+        top: -115px;
+    }
+
+    .form {
+        top: -100px;
+    }
+
+    .budget {
+        position: relative;
+        left: -5px;
+        width: 156px;
+    }
+
+    .subject {
+        width: 155px;
+        position: relative;
+        left: 7px;
+    }
+
+    .form-button {
+        left: -98px;
+        top: -34px;
+    }
+
+    .footer-contain {
+        height: 340px;
+    }
+
+    .bottom-section {
+        position: relative;
+        top: 415px;
+    }
+
+    .bottom-nav a {
+        position: relative;
+        left: 10px;
+        margin: 0px 2px;
+        font-size: 13px;
+        top: -20px;
+    }
+
+    .bottom-copy {
+        font-size: 14px;
+        position: relative;
+        top: -35px;
+        left: -20px;
+    }
+
+    .theme {
+        font-size: 14px;
+        top: -45px;
+    }
+
+    .theme-col {
+        height: 0px;
+    }
+}
+
+@media(min-width: 375px) and (max-width: 424px) {
+
+    html,
+    body {
+        height: 100%;
+        margin: 0;
+    }
+
+    .home-column {
+        top: -30px;
+    }
+
+    .cards-row {
+        position: relative;
+        top: -110px;
+    }
+
+    .card-experience {
+        width: 105px;
+    }
+
+    .EXPERIENCE {
+        position: relative;
+        left: -38px;
+    }
+
+    .card-projects {
+        width: 140px;
+    }
+
+    .PROJECT {
+        position: relative;
+        left: -19px;
+    }
+
+    .card-client {
+        width: 110px;
+        height: 105px;
+    }
+
+    .CLIENT {
+        position: relative;
+        left: -45px;
+        padding: 0px 0px !important;
+        width: 153px !important;
+        top: 20px;
+    }
+    .home-image{
+                height: 100%;
+        width: 100%;
+        object-fit: cover;
+        position: relative;
+        top: -289px;
+    }
+
+    .cardclients-heading {
+        position: relative;
+        left: 98px;
+        width: 0px;
+    }
+
+    .cardclients-para {
+        position: relative;
+        left: 50px;
+        width: 98px;
+    }
+
+    .About-image{
+                height: 100%;
+        width: 100%;
+        object-fit: cover;
+        position: relative;
+        top: -20px;
+    }
+
+    .About-section {
+        top: -280px;
+    }
+
+    .social-icons {
+        width: 228px;
+        left: 65px;
+        margin: 0px 0px;
+        top: -62px;
+        height: 54px;
+    }
+
+    .social-icons a {
+        top: 10px;
+    }
+
+    .About-professional {
+        top: -53px;
+    }
+
+    .process-section {
+        position: relative;
+        top: 300px;
+    }
+
+    .process-sect {
+        top: 75px;
+    }
+
+    .process-sect2 {
+        top: 40px;
+    }
+
+    .process-sect3 {
+        top: 30px;
+    }
+
+    .process-sect4 {
+        top: 30px;
+    }
+
+    .portfolio-section{
+                position: relative;
+        top: 300px;
+    }
+
+    .projectidea-section{
+                position: relative;
+        top: 300px;
+    }
+
+    .blog-section{
+                position: relative;
+        top: 300px;
+    }
+    .SKILL {
+        top: -150px;
+    }
+
+    .Skill-sect {
+        top: -115px;
+    }
+
+    .SKILL-contain {
+        height: 920px;
+    }
+
+    .clients-image2{
+                position: relative;
+        left: -23px;
+    }
+
+    .clients-image3{
+                position: relative;
+        left: -22px;
+        top: -11px;
+    }
+
+    .clients-image4{
+                position: relative;
+        left: -20px;
+    }
+
+    .Testimonial-section {
+        position: relative;
+        top: -50px;
+    }
+
+    .discuss-section {
+        top: -190px;
+    }
+
+    .discuss-container {
+        height: 1230px;
+        position: relative;
+        top: 80px;
+    }
+
+    .discuss-para {
+        font-size: 15px;
+    }
+
+    .address-main {
+        top: -65px;
+        left: -15px;
+    }
+    .adress-text{
+                 position: relative;
+        left: 37px;
+    }
+
+    .address-para {
+        position: relative;
+        left: -20px;
+    }
+
+    .location-image {
+        position: relative;
+        top: -35px;
+    }
+
+    .location-main {
+        top: -95px;
+        left: -30px;
+    }
+
+    .call-image {
+        position: relative;
+        top: -45px;
+    }
+
+    .call-main {
+        top: -103px;
+        left: -37px;
+    }
+
+    .social-icon {
+        position: relative;
+        top: -115px;
+    }
+
+    .form {
+        top: -100px;
+    }
+
+    .budget {
+        position: relative;
+        left: -5px;
+        width: 125px;
+    }
+
+    .subject {
+        width: 135px;
+        position: relative;
+        left: 8px;
+    }
+
+    .form-button {
+        left: -75px;
+        top: -40px;
+    }
+
+    .footer-contain {
+        height: 340px;
+    }
+
+    .bottom-section {
+        position: relative;
+        top: 480px;
+    }
+
+    .bottom-nav a {
+        position: relative;
+        left: 10px;
+        margin: 0px 1px;
+        font-size: 11px;
+        top: -20px;
+    }
+
+    .bottom-copy {
+        font-size: 14px;
+        position: relative;
+        top: -35px;
+        left: -20px;
+    }
+
+    .theme {
+        font-size: 14px;
+        top: -45px;
+    }
+
+    .theme-col {
+        height: 0px;
+    }
+}
+
+@media(max-width: 320px) { 
+    .home-column {
+        top: -30px;
+    }
+
+    .cards-row {
+        position: relative;
+        top: -110px;
+        left: 15px;
+        width: 298px;
+    }
+
+    .card-experience {
+        width: 290px;
+    }
+
+    .EXPERIENCE {
+        position: relative;
+        left: 43px;
+    }
+
+    .card-projects {
+        width: 290px;
+        top: -25px;
+        left: -9px;
+    }
+
+    .PROJECT {
+        position: relative;
+        left: 43px;
+    }
+
+    .card-client {
+        width: 290px;
+        top: -55px;
+        left: -9px;
+    }
+
+    .home-image {
+                height: 100%;
+        width: 100%;
+        object-fit: cover;
+        position: relative;
+        top: -350px;
+    }
+
+    .CLIENT {
+        position: relative;
+        left: 43px;
+    }
+
+    .About-image{
+                height: 100%;
+        width: 100%;
+        object-fit: cover;
+        position: relative;
+        top: -20px;
+    }
+
+    .About-section {
+        top: -350px;
+    }
+
+    .social-icons {
+        width: 223px;
+        left: -112px;
+        top: -52px;
+        height: 45px;
+    }
+
+    .social-icons a {
+        top: 6px;
+        left: 0px;
+    }
+
+    .About-professional {
+        top: -25px;
+    }
+
+    .professional-heading {
+        font-size: 27px;
+    }
+
+    .professional-para {
+        font-size: 14px;
+    }
+
+    .process-section {
+        position: relative;
+        top: 350px;
+    }
+
+    .process-sect {
+        top: 70px;
+    }
+
+    .process-sect2 {
+        top: 40px;
+    }
+
+    .process-sect3 {
+        top: 40px;
+    }
+
+    .process-sect4 {
+        top: 40px;
+    }
+
+    .portfolio-section {
+        position: relative;
+        top: 350px;
+    }
+
+    .projectidea-section {
+        position: relative;
+        top: 350px;
+    }
+
+    .blog-section {
+        position: relative;
+        top: 350px;
+    }
+
+    .SKILL {
+        top: -165px;
+    }
+
+    .Skill-section {
+        height: 1180px;
+    }
+
+    .Skill-sect {
+        top: -120px;
+    }
+
+    .clients-image2 {
+        position: relative;
+        left: -20px;
+    }
+
+    .clients-image3 {
+        position: relative;
+        left: -20px;
+    }
+
+    .clients-image4 {
+        position: relative;
+        left: -20px;
+    }
+
+    .Testimonial-section {
+        position: relative;
+        top: -50px;
+    }
+
+    .discuss-section {
+        top: -90px;
+    }
+
+    .discuss-container {
+        height: 1260px;
+    }
+
+    .discuss-heading {
+        font-size: 27px;
+    }
+
+    .address-main {
+        top: -65px;
+        left: 25px;
+    }
+    .adress-text{
+                position: relative;
+        left: 15px;
+    }
+
+    .address-para {
+        position: relative;
+        left: -18px;
+    }
+
+    .discuss-location {
+        position: relative;
+        top: -50px;
+    }
+
+    .location-main {
+        top: -65px;
+        left: 10px;
+    }
+
+    .discuss-call {
+        position: relative;
+        top: -80px;
+    }
+
+    .call-main {
+        top: -55px;
+    }
+
+    .social-icon {
+        position: relative;
+        top: -165px;
+    }
+
+    .form {
+        top: -155px;
+    }
+
+    .budget {
+        width: 220px;
+        height: 40px;
+    }
+
+    .subject {
+        width: 220px;
+        height: 40px;
+        position: relative;
+        top: 22px;
+    }
+
+    .message {
+        position: relative;
+        top: 22px;
+    }
+
+    .form-button {
+        left: -45px;
+        top: -5px;
+    }
+
+    .bottom-section {
+        position: relative;
+        top: 540px;
+    }
+
+    .bottom-nav a {
+        position: relative;
+        left: 10px;
+        margin: 0px -3px;
+        font-size: 11px;
+        top: -20px;
+    }
+
+    .bottom-copy {
+        font-size: 12px;
+        position: relative;
+        top: -45px;
+        left: -20px;
+    }
+
+    .theme {
+        font-size: 12px;
+        top: -72px;
+    }
+
+    .theme-col {
+        height: 0px;
+    }
+}
